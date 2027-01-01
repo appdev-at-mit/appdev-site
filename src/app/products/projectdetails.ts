@@ -23,6 +23,14 @@ export const featuredProjects = [
     imageUrl: "/uropsearch.png",
     team: "Nyan Lin Htet, Alyssa Liu, Neha Sane",
   },
+  {
+    title: "Busy Beaver",
+    description:
+      "A marketplace-style app that connects members of the MIT community through everyday tasks and opportunities to help one another, while getting a little reward along the way.",
+    link: "https://busybeaver.mit.edu",
+    imageUrl: "/busy-beaver.webp",
+    team: "Sophia Chen, Pedro Villafranco, Jovian Soejono, Erick Chen, Natalia Dyers, Jany Zhang",
+  },
 ];
 
 export const archivedProjects = [
