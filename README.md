@@ -14,9 +14,16 @@ Our mission is to build web and mobile apps with the goal of:
 Featured on the [products page](https://www.mitappdev.com/products):
 
 - [MapIT](https://mitmapit.org) — campus navigation
-- Full House — summer housing search
+- [Octopi](https://octopi.mit.edu) — MIT assignments in one place
+- [Busy Beaver](https://busybeaver.mit.edu) — marketplace for everyday tasks in the MIT community
 - [MIT Clubs](https://mitclubs.com/) — student org directory
 - [UROP Search Engine](https://miturop.org/) — UROP listing search & resume matching
+
+Archived:
+
+- Full House — summer housing search
+- Typynb — type checking for Python notebooks in VS Code
+- DormPop — secondhand clothes and dorm finds marketplace
 
 ## Getting Started
 
