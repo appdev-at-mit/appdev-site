@@ -8,6 +8,22 @@ export const featuredProjects = [
     team: "Alexander Liang, Bhadra Rupesh, Eric Zhan, Grant Hu, Hailey Pan, Jieruei Chang, Jocelyn Zheng, Kao Anchaleenukoon, Nicole Zheng, Samantha Shih",
   },
   {
+    title: "Octopi",
+    description:
+      "See all your MIT assignments in one place, automatically on your phone and desktop.",
+    link: "https://octopi.mit.edu",
+    imageUrl: "/octopi.webp",
+    team: "Pedro Villafranco, Kaemyn Brown, Nicole Zheng",
+  },
+  {
+    title: "Busy Beaver",
+    description:
+      "A marketplace-style app that connects members of the MIT community through everyday tasks and opportunities to help one another, while getting a little reward along the way.",
+    link: "https://busybeaver.mit.edu",
+    imageUrl: "/busy-beaver.webp",
+    team: "Sophia Chen, Pedro Villafranco, Jovian Soejono, Erick Chen, Natalia Dyers, Jany Zhang",
+  },
+  {
     title: "MIT Clubs",
     description:
       "There are too many clubs and organizations to keep track of. Browse MIT's full list of clubs, and filter by club size, focus, and recruiting status to find your fit.",
@@ -22,14 +38,6 @@ export const featuredProjects = [
     link: "https://miturop.org/",
     imageUrl: "/uropsearch.png",
     team: "Nyan Lin Htet, Alyssa Liu, Neha Sane",
-  },
-  {
-    title: "Busy Beaver",
-    description:
-      "A marketplace-style app that connects members of the MIT community through everyday tasks and opportunities to help one another, while getting a little reward along the way.",
-    link: "https://busybeaver.mit.edu",
-    imageUrl: "/busy-beaver.webp",
-    team: "Sophia Chen, Pedro Villafranco, Jovian Soejono, Erick Chen, Natalia Dyers, Jany Zhang",
   },
 ];
 
